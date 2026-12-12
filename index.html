@@ -2,13 +2,13 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sip &amp; Style · قريباً</title>
-<meta name="claude:search" content="A pastel coming-soon landing page for a small Bahraini brand called Sip &amp; Style. Visitors see a striped café-awning header, an illustrated pink café cart, a yellow ticket sign reading coming soon in Arabic, and buttons to follow on Instagram or message on WhatsApp. Soft pink, butter yellow and brown, Arabic right-to-left.">
+<meta name="claude:search" content="A three-page bilingual Arabic and English pastel website for Sip &amp; Style, a small Bahraini brand opening soon. A home page with a café-cart illustration and a coming-soon ticket, an about page explaining who they are and why the name Sip &amp; Style, and a contact page with Instagram and WhatsApp. Pink, butter yellow and brown with a striped awning, Arabic right-to-left, tab navigation.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@1,700&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,700;1,700&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--pk:#F8D9E0;--pk2:#F3C4CF;--y:#FAE8B4;--br:#7A6253;--cr:#FFFBF2;--ac:#D9909F;--w:#FFFEFA}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--cr);color:var(--br);font:17px/1.7 "Noto Naskh Arabic",serif;overflow-x:clip;
+body{margin:0;background:var(--cr);color:var(--br);font:17px/1.75 "Noto Naskh Arabic",serif;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column;
 background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cpath d='M22 30c-3-2-6-4-6-7 0-2 2-3 3-3s2 1 3 2c1-1 2-2 3-2s3 1 3 3c0 3-3 5-6 7z' fill='%23F8D9E0'/%3E%3Cpath d='M67 74c-2-1.5-4-3-4-5 0-1.5 1-2 2-2s1.5.7 2 1.4c.5-.7 1-1.4 2-1.4s2 .5 2 2c0 2-2 3.5-4 5z' fill='%23FAE8B4'/%3E%3C/svg%3E")}
 .en{font-family:"Crimson Text",Georgia,serif;font-style:italic;font-weight:700;direction:ltr;unicode-bidi:isolate}
 .en b{color:var(--ac)}
@@ -17,76 +17,208 @@ a{color:inherit}
 </style></head><body>
 
 <style>
-.aw{height:110px;background:repeating-linear-gradient(90deg,var(--pk) 0 60px,var(--w) 60px 120px);border-top:10px solid var(--br);position:relative}
-.aw::after{content:"";position:absolute;inset:auto 0 -26px 0;height:28px;
-background:radial-gradient(circle at 30px 0,var(--pk) 26px,var(--br) 27px 29px,transparent 30px) 0 0/60px 30px repeat-x}
-header{max-width:1100px;margin:0 auto;padding:16px 20px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1;margin-top:-100px}
-.logo{font-size:30px;background:var(--w);border:3px solid var(--br);border-radius:40px;padding:2px 22px}
-.ig{font:600 15px system-ui,sans-serif;background:var(--w);border:3px solid var(--br);border-radius:40px;padding:8px 16px;text-decoration:none;direction:ltr}
+.aw{height:110px;background:repeating-linear-gradient(90deg,var(--pk) 0 60px,var(--w) 60px 120px);border-top:10px solid var(--br);position:relative;flex:none}
+.aw::after{content:"";position:absolute;inset:auto 0 -26px 0;height:28px;background:radial-gradient(circle at 30px 0,var(--pk) 26px,var(--br) 27px 29px,transparent 30px) 0 0/60px 30px repeat-x}
+header{width:100%;max-width:1100px;margin:-100px auto 0;padding:16px 20px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:2}
+.logo{font-size:30px;background:var(--w);border:3px solid var(--br);border-radius:40px;padding:2px 22px;text-decoration:none}
+.tabs{display:flex;gap:8px}
+.tabs a{display:flex;align-items:center;gap:6px;min-height:46px;font-weight:700;font-size:16px;background:var(--w);border:3px solid var(--br);border-radius:40px;padding:4px 18px;text-decoration:none;transition:background .2s}
+.tabs a[aria-current=page]{background:var(--pk);box-shadow:0 4px 0 var(--br)}
+.tabs svg{width:22px;height:22px;flex:none}
+@media(max-width:700px){
+ .tabs{position:fixed;inset:auto 10px 10px 10px;z-index:9;background:var(--br);border-radius:40px;padding:6px;justify-content:space-between;box-shadow:0 10px 30px rgba(122,98,83,.3)}
+ .tabs a{flex:1;flex-direction:column;gap:0;justify-content:center;border:0;background:none;color:var(--cr);font-size:13px;padding:4px;min-height:56px;line-height:1.3}
+ .tabs a[aria-current=page]{background:var(--pk);color:var(--br);box-shadow:none}
+ header{justify-content:center}
+ footer{padding-bottom:110px}
+}
+
+.lang{min-width:52px;min-height:46px;font:700 16px system-ui,sans-serif;color:var(--br);background:var(--y);border:3px solid var(--br);border-radius:40px;cursor:pointer;order:3}
+.lang:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+html[lang=en] .plq .en,html[lang=en] .ticket .en{font-family:"Noto Naskh Arabic",serif;font-style:normal;direction:rtl}
+html[lang=en] .ticket strong{font-size:clamp(36px,6vw,56px);white-space:nowrap}
+html[lang=en] body{font-family:"Crimson Text",Georgia,serif;font-size:19px}
+html[lang=en] .plq strong,html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{font-family:"Crimson Text",Georgia,serif}
+@media(max-width:700px){header{justify-content:space-between}}
 </style>
 <div class="aw"></div>
-<header><span class="logo en">Sip <b>&amp;</b> Style</span><a class="ig" href="https://instagram.com/sipstyle.bh">@sipstyle.bh</a></header>
+<header>
+ <a class="logo en" href="#home">Sip <b>&amp;</b> Style</a>
+ <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+ <nav class="tabs" aria-label="الصفحات">
+  <a href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9H3z"/><path d="M12 17.5s-3-1.8-3-3.6c0-1 .8-1.6 1.5-1.6.6 0 1.1.4 1.5 1 .4-.6.9-1 1.5-1 .7 0 1.5.6 1.5 1.6 0 1.8-3 3.6-3 3.6z" fill="currentColor" stroke="none"/></svg><span data-k="k20">الرئيسية</span></a>
+  <a href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 9h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8.5 6.5c0-1.2 1-1.3 1-2.5M12 6.5c0-1.2 1-1.3 1-2.5"/></svg><span data-k="k25">من نحن</span></a>
+  <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 13.5s-2.6-1.6-2.6-3.1c0-.9.7-1.4 1.3-1.4.5 0 1 .3 1.3.9.3-.6.8-.9 1.3-.9.6 0 1.3.5 1.3 1.4 0 1.5-2.6 3.1-2.6 3.1z" fill="currentColor" stroke="none"/></svg><span data-k="k29">تواصل</span></a>
+ </nav>
+</header>
 
 <style>
-.hero{max-width:1100px;margin:0 auto;padding:70px 20px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
-.ticket{display:inline-block;background:var(--y);border:4px solid var(--br);padding:14px 46px;border-radius:14px;box-shadow:6px 8px 0 rgba(122,98,83,.15);outline:2px solid var(--br);outline-offset:-12px;text-align:center}
-.ticket strong{display:block;font-size:clamp(44px,7vw,68px);line-height:1.15}
-.ticket .en{font-size:22px;color:var(--ac)}
-h1{font-size:clamp(32px,4.6vw,48px);line-height:1.2;margin:30px 0 10px}
-.lead{max-width:30em;margin:0 0 26px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:10px 24px;border:3px solid var(--br);border-radius:40px;font-weight:700;text-decoration:none;box-shadow:0 5px 0 var(--br);transition:transform .15s,box-shadow .15s}
+main{flex:1;width:100%}
+.page{display:none;max-width:1100px;margin:0 auto;padding:60px 20px 60px;animation:in .45s ease both}
+.page.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.plq{display:table;margin:0 auto 26px;background:var(--y);border:4px solid var(--br);border-radius:14px;outline:2px solid var(--br);outline-offset:-10px;padding:6px 40px 8px;text-align:center;box-shadow:6px 8px 0 rgba(122,98,83,.13)}
+.plq strong{display:block;font-size:clamp(28px,4vw,38px);line-height:1.4}
+.plq .en{display:block;font-size:20px;color:var(--ac);margin-top:-6px}
+.card{background:#fff;border:3px solid var(--br);border-radius:26px;padding:26px;outline:2px dashed var(--pk2);outline-offset:-12px;box-shadow:5px 8px 0 rgba(122,98,83,.1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 26px;border:3px solid var(--br);border-radius:40px;font-weight:700;text-decoration:none;box-shadow:0 5px 0 var(--br);transition:transform .15s,box-shadow .15s}
 .btn:hover,.btn:focus-visible{transform:translateY(3px);box-shadow:0 2px 0 var(--br);outline:none}
-.p{background:var(--pk)}.w{background:var(--w)}
-.art{position:relative;text-align:center}
-.art svg.cart{width:min(100%,460px);height:auto;animation:bob 4s ease-in-out infinite}
-.art .shadow{width:60%;height:22px;margin:-10px auto 0;border-radius:50%;background:rgba(122,98,83,.1)}
-.h{position:absolute;width:34px;animation:fl 5s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-10px)}}
+.p{background:var(--pk)}.w{background:var(--w)}.y{background:var(--y)}
+.h{position:absolute;width:32px;animation:fl 5s ease-in-out infinite}
 @keyframes fl{50%{transform:translateY(-14px) rotate(-8deg)}}
-@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);text-align:center;padding-top:50px}.btns{justify-content:center}.lead{margin-inline:auto}.art{order:-1}}
 </style>
-<main class="hero">
- <div>
-  <div class="ticket"><strong>قريباً</strong><span class="en">coming soon</span></div>
-  <h1>تفاصيل حلوة لكل يوم</h1>
-  <p class="lead">مشروع بحريني صغير قاعد يتجهز لكم بكل حب. تصاميم خاصة وحصرية بتوصلكم قريب إن شاء الله، تابعونا عشان تكونون أول من يشوف ♡</p>
-  <div class="btns">
-   <a class="btn p" href="https://instagram.com/sipstyle.bh">تابعونا في الانستقرام</a>
-   <a class="btn w" href="https://wa.me/97339690552?text=%D9%87%D9%84%D8%A7%20Sip%20%26%20Style%20%F0%9F%A4%8D%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%88%D9%84%20%D9%85%D8%A7%20%D8%AA%D9%81%D8%AA%D8%AD%D9%88%D9%86">كلمونا واتساب</a>
+<main>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
+.ticket{display:inline-block;background:var(--y);border:4px solid var(--br);padding:12px 50px;border-radius:14px;box-shadow:6px 8px 0 rgba(122,98,83,.15);outline:2px solid var(--br);outline-offset:-12px;text-align:center}
+.ticket strong{display:block;font-size:clamp(48px,8vw,74px);line-height:1.15}
+.ticket .en{font-size:24px;color:var(--ac)}
+#p-home h1{font-size:clamp(32px,4.6vw,48px);line-height:1.25;margin:28px 0 8px}
+#p-home .lead{max-width:30em;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.art{position:relative;text-align:center}
+.art svg.cart{width:min(100%,440px);height:auto;animation:bob 4s ease-in-out infinite}
+.art .sh{width:60%;height:22px;margin:-10px auto 0;border-radius:50%;background:rgba(122,98,83,.1)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);text-align:center}.btns{justify-content:center}#p-home .lead{margin-inline:auto}.art{order:-1}.art svg.cart{width:min(85%,330px)}.page{padding-top:44px}}
+</style>
+<section class="page" id="p-home" aria-label="الرئيسية">
+ <div class="hero">
+  <div>
+   <div class="ticket"><strong><span data-k="k26">قريباً</span></strong><span class="en" data-k="s1">coming soon</span></div>
+   <h1><span data-k="k12">تفاصيل حلوة لكل يوم</span></h1>
+   <p class="lead"><span data-k="k2">مشروع بحريني صغير قاعد يتجهز لكم بكل حب. تصاميم خاصة وحصرية بتوصلكم قريب إن شاء الله، تابعونا عشان تكونون أول من يشوف ♡</span></p>
+   <div class="btns"><a class="btn p" href="#about"><span data-k="k15">تعرفوا علينا</span></a><a class="btn w" href="https://instagram.com/sipstyle.bh"><span data-k="k11">تابعونا في الانستقرام</span></a></div>
+  </div>
+  <div class="art">
+   <svg class="h" style="top:8%;right:6%" viewBox="0 0 24 24" aria-hidden="true"><path d='M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.7 3.8 4.2 7.3C19.5 16.4 12 21 12 21z' fill='#F8D9E0' stroke='#7A6253' stroke-width='1.4'/></svg><svg class="h" style="top:58%;left:4%;width:24px;animation-delay:-2s" viewBox="0 0 24 24" aria-hidden="true"><path d='M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.7 3.8 4.2 7.3C19.5 16.4 12 21 12 21z' fill='#FAE8B4' stroke='#7A6253' stroke-width='1.4'/></svg><svg class="h" style="bottom:6%;right:14%;width:20px;animation-delay:-1s" viewBox="0 0 24 24" aria-hidden="true"><path d='M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.7 3.8 4.2 7.3C19.5 16.4 12 21 12 21z' fill='#FAE8B4' stroke='#7A6253' stroke-width='1.4'/></svg>
+   <svg class="cart" viewBox="0 -30 600 640" role="img" aria-label="عربة Sip &amp; Style الوردية"><g transform="translate(300 300) scale(1.6)"><circle cx="-75" cy="118" r="30" fill="#7A6253"/><circle cx="-75" cy="118" r="17" fill="#FAE8B4"/><circle cx="-75" cy="118" r="5" fill="#7A6253"/><circle cx="75" cy="118" r="30" fill="#7A6253"/><circle cx="75" cy="118" r="17" fill="#FAE8B4"/><circle cx="75" cy="118" r="5" fill="#7A6253"/><rect x="-130" y="10" width="260" height="100" rx="18" fill="#F8D9E0" stroke="#7A6253" stroke-width="7"/><path transform="translate(0 58) scale(2.0)" d="M0 -6 C -4 -14, -16 -10, -12 0 L0 12 L12 0 C 16 -10, 4 -14, 0 -6 Z" fill="#FAE8B4" stroke="#7A6253" stroke-width="1.25" stroke-linejoin="round"/><rect x="-145" y="-6" width="290" height="20" rx="8" fill="#7A6253"/><rect x="-128" y="-120" width="12" height="118" fill="#7A6253"/><rect x="116" y="-120" width="12" height="118" fill="#7A6253"/><g transform="translate(-72 -26) scale(1.45)"><path d="M10 -6 C22 -6 22 10 10 10" fill="none" stroke="#7A6253" stroke-width="3.5"/><path d="M-12 -12 H12 V10 Q12 16 6 16 H-6 Q-12 16 -12 10 Z" fill="#F8D9E0" stroke="#7A6253" stroke-width="3"/></g><g transform="translate(-24 -26) scale(1.45)"><rect x="-9" y="-24" width="18" height="6" rx="2" fill="#7A6253"/><path d="M-8 -18 H8 L6 16 H-6 Z" fill="#FAE8B4" stroke="#7A6253" stroke-width="3"/></g><g transform="translate(24 -26) scale(1.45)"><path d="M2 -14 L7 -26" stroke="#7A6253" stroke-width="3" stroke-linecap="round"/><rect x="-10" y="-14" width="20" height="30" rx="5" fill="#FDF0F3" stroke="#7A6253" stroke-width="3"/></g><g transform="translate(72 -26) scale(1.45)"><path d="M10 -6 C22 -6 22 10 10 10" fill="none" stroke="#7A6253" stroke-width="3.5"/><path d="M-12 -12 H12 V10 Q12 16 6 16 H-6 Q-12 16 -12 10 Z" fill="#FAE8B4" stroke="#7A6253" stroke-width="3"/></g><defs><clipPath id="dm1"><path d="M-160 -120 Q0 -270 160 -120 Z"/></clipPath></defs><g clip-path="url(#dm1)"><path d="M0 -280 L-160.0 -115 L-106.66666666666666 -115 Z" fill="#F8D9E0"/><path d="M0 -280 L-106.66666666666666 -115 L-53.33333333333333 -115 Z" fill="#FFFEFA"/><path d="M0 -280 L-53.33333333333333 -115 L0.0 -115 Z" fill="#F8D9E0"/><path d="M0 -280 L0.0 -115 L53.33333333333334 -115 Z" fill="#FFFEFA"/><path d="M0 -280 L53.33333333333334 -115 L106.66666666666669 -115 Z" fill="#F8D9E0"/><path d="M0 -280 L106.66666666666669 -115 L160.0 -115 Z" fill="#FFFEFA"/></g><path d="M-160 -120 Q0 -270 160 -120" fill="none" stroke="#7A6253" stroke-width="7" stroke-linejoin="round"/><path d="M-160 -120 Q-133.33333333333334 -82 -106.66666666666666 -120 Q-79.99999999999999 -82 -53.33333333333333 -120 Q-26.66666666666666 -82 0.0 -120 Q26.666666666666668 -82 53.33333333333334 -120 Q80.00000000000001 -82 106.66666666666669 -120 Q133.33333333333334 -82 160.0 -120  Z" fill="#F8D9E0" stroke="#7A6253" stroke-width="6" stroke-linejoin="round"/><circle cx="0" cy="-196" r="11" fill="#F8D9E0" stroke="#7A6253" stroke-width="5"/></g></svg>
+   <div class="sh"></div>
   </div>
  </div>
- <div class="art">
-  <svg class="h" style="top:8%;right:6%" viewBox="0 0 24 24"><path d='M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.7 3.8 4.2 7.3C19.5 16.4 12 21 12 21z' fill='#F8D9E0' stroke='#7A6253' stroke-width='1.4'/></svg>
-  <svg class="h" style="top:58%;left:4%;width:26px;animation-delay:-2s" viewBox="0 0 24 24"><path d='M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.7 3.8 4.2 7.3C19.5 16.4 12 21 12 21z' fill='#FAE8B4' stroke='#7A6253' stroke-width='1.4'/></svg>
-  <svg class="h" style="bottom:4%;right:12%;width:22px;animation-delay:-1s" viewBox="0 0 24 24"><path d='M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.7 3.8 4.2 7.3C19.5 16.4 12 21 12 21z' fill='#FAE8B4' stroke='#7A6253' stroke-width='1.4'/></svg>
-  <svg class="cart" viewBox="0 -30 600 640" role="img" aria-label="عربة قهوة وردية"><g transform="translate(300 300) scale(1.6)"><circle cx="-75" cy="118" r="30" fill="#7A6253"/><circle cx="-75" cy="118" r="17" fill="#FAE8B4"/><circle cx="-75" cy="118" r="5" fill="#7A6253"/><circle cx="75" cy="118" r="30" fill="#7A6253"/><circle cx="75" cy="118" r="17" fill="#FAE8B4"/><circle cx="75" cy="118" r="5" fill="#7A6253"/><rect x="-130" y="10" width="260" height="100" rx="18" fill="#F8D9E0" stroke="#7A6253" stroke-width="7"/><path transform="translate(0 58) scale(2.0)" d="M0 -6 C -4 -14, -16 -10, -12 0 L0 12 L12 0 C 16 -10, 4 -14, 0 -6 Z" fill="#FAE8B4" stroke="#7A6253" stroke-width="1.25" stroke-linejoin="round"/><rect x="-145" y="-6" width="290" height="20" rx="8" fill="#7A6253"/><rect x="-128" y="-120" width="12" height="118" fill="#7A6253"/><rect x="116" y="-120" width="12" height="118" fill="#7A6253"/><g transform="translate(-72 -26) scale(1.45)"><path d="M10 -6 C22 -6 22 10 10 10" fill="none" stroke="#7A6253" stroke-width="3.5"/><path d="M-12 -12 H12 V10 Q12 16 6 16 H-6 Q-12 16 -12 10 Z" fill="#F8D9E0" stroke="#7A6253" stroke-width="3"/></g><g transform="translate(-24 -26) scale(1.45)"><rect x="-9" y="-24" width="18" height="6" rx="2" fill="#7A6253"/><path d="M-8 -18 H8 L6 16 H-6 Z" fill="#FAE8B4" stroke="#7A6253" stroke-width="3"/></g><g transform="translate(24 -26) scale(1.45)"><path d="M2 -14 L7 -26" stroke="#7A6253" stroke-width="3" stroke-linecap="round"/><rect x="-10" y="-14" width="20" height="30" rx="5" fill="#FDF0F3" stroke="#7A6253" stroke-width="3"/></g><g transform="translate(72 -26) scale(1.45)"><path d="M10 -6 C22 -6 22 10 10 10" fill="none" stroke="#7A6253" stroke-width="3.5"/><path d="M-12 -12 H12 V10 Q12 16 6 16 H-6 Q-12 16 -12 10 Z" fill="#FAE8B4" stroke="#7A6253" stroke-width="3"/></g><defs><clipPath id="dm1"><path d="M-160 -120 Q0 -270 160 -120 Z"/></clipPath></defs><g clip-path="url(#dm1)"><path d="M0 -280 L-160.0 -115 L-106.66666666666666 -115 Z" fill="#F8D9E0"/><path d="M0 -280 L-106.66666666666666 -115 L-53.33333333333333 -115 Z" fill="#FFFEFA"/><path d="M0 -280 L-53.33333333333333 -115 L0.0 -115 Z" fill="#F8D9E0"/><path d="M0 -280 L0.0 -115 L53.33333333333334 -115 Z" fill="#FFFEFA"/><path d="M0 -280 L53.33333333333334 -115 L106.66666666666669 -115 Z" fill="#F8D9E0"/><path d="M0 -280 L106.66666666666669 -115 L160.0 -115 Z" fill="#FFFEFA"/></g><path d="M-160 -120 Q0 -270 160 -120" fill="none" stroke="#7A6253" stroke-width="7" stroke-linejoin="round"/><path d="M-160 -120 Q-133.33333333333334 -82 -106.66666666666666 -120 Q-79.99999999999999 -82 -53.33333333333333 -120 Q-26.66666666666666 -82 0.0 -120 Q26.666666666666668 -82 53.33333333333334 -120 Q80.00000000000001 -82 106.66666666666669 -120 Q133.33333333333334 -82 160.0 -120  Z" fill="#F8D9E0" stroke="#7A6253" stroke-width="6" stroke-linejoin="round"/><circle cx="0" cy="-196" r="11" fill="#F8D9E0" stroke="#7A6253" stroke-width="5"/></g></svg>
-  <div class="shadow"></div>
- </div>
-</main>
-
-<style>
-.why{max-width:1100px;margin:0 auto;padding:30px 20px 80px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
-.card{background:#fff;border:3px solid var(--br);border-radius:26px;padding:26px 24px 22px;outline:2px dashed var(--pk2);outline-offset:-12px;box-shadow:5px 8px 0 rgba(122,98,83,.1)}
-.n{width:54px;height:54px;display:grid;place-items:center;background:var(--pk);border:3px solid var(--br);border-radius:50%;font:700 22px "Crimson Text",serif;margin-bottom:10px}
-.card h2{font-size:22px;margin:0 0 4px}.card p{margin:0;font-size:16px}
-</style>
-<section class="why" aria-label="ليش Sip &amp; Style">
- <div class="card"><div class="n">1</div><h2>تصاميم خاصة وحصرية</h2><p>كل تصميم مختار بعناية عشان يناسب ذوقكم ويطلع مميز.</p></div>
- <div class="card"><div class="n">2</div><h2>تغليف يفرّح</h2><p>طلبكم يوصلكم مرتب وناعم، يصلح هدية أو حق نفسكم.</p></div>
- <div class="card"><div class="n">3</div><h2>من البحرين ولكم</h2><p>مشروع بحريني صغير، سويناه بكل حب وتفاصيل.</p></div>
 </section>
 
 <style>
-footer{background:var(--pk);position:relative;padding:44px 20px 34px;margin-top:20px}
-footer::before{content:"";position:absolute;inset:-28px 0 auto 0;height:30px;
-background:radial-gradient(circle at 30px 30px,var(--pk) 26px,var(--br) 27px 29px,transparent 30px) 0 0/60px 30px repeat-x}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-bottom:46px}
+.ab h2{font-size:26px;margin:0 0 6px}.ab p{margin:0}
+.name{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:18px;align-items:stretch;margin-bottom:22px}
+.wd{background:#fff;border:3px solid var(--br);border-radius:26px;padding:24px;text-align:center;box-shadow:5px 8px 0 rgba(122,98,83,.1)}
+.wd .en{display:block;font-size:56px;line-height:1.1}
+.wd small{display:block;font-weight:700;font-size:22px;color:var(--ac);margin:2px 0 6px}
+.wd:first-child{background:var(--pk)}.wd:last-child{background:var(--y)}
+.amp{align-self:center;font-size:64px;color:var(--ac)}
+.sum{text-align:center;font-size:clamp(22px,3vw,28px);font-weight:700;margin:6px 0 0}
+.sum .en{font-size:1.1em}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:46px}
+.vals .card{text-align:center;padding:22px 18px}
+.n{width:54px;height:54px;margin:0 auto 8px;display:grid;place-items:center;background:var(--pk);border:3px solid var(--br);border-radius:50%}
+.n svg{width:26px;height:26px}
+.vals h3{margin:0;font-size:20px}.vals p{margin:4px 0 0;font-size:16px}
+@media(max-width:760px){.ab,.vals{grid-template-columns:minmax(0,1fr)}.name{grid-template-columns:minmax(0,1fr)}.amp{text-align:center;line-height:.6}}
+</style>
+<section class="page" id="p-about" aria-label="من نحن">
+ <div class="plq"><strong><span data-k="k25">من نحن</span></strong><span class="en" data-k="s2">about us</span></div>
+ <div class="ab">
+  <div class="card"><h2><span data-k="k22">مشروعنا</span></h2><p><span data-k="k1">Sip &amp; Style مشروع بحريني صغير للقلاصات والمقات والأكواب والكوسترات. نختار لكم تصاميم خاصة وحصرية تناسب ذوقكم ومزاجكم.</span></p></div>
+  <div class="card"><h2><span data-k="k27">فكرتنا</span></h2><p><span data-k="k0">نآمن إن التفاصيل الصغيرة هي اللي تفرق. كوب حلو مع قهوة الصبح يقدر يغير مزاجك، وعشان جذي نبي كوبك يكون جزء من تفاصيلك الحلوة كل يوم.</span></p></div>
+ </div>
+ <div class="plq"><strong><span data-k="k7">ليش سمّينا نفسنا Sip &amp; Style؟</span></strong></div>
+ <div class="name">
+  <div class="wd"><span class="en">Sip</span><small><span data-k="k19">يعني رشفة</span></small><p><span data-k="k5">لحظة صغيرة حلوة في يومك، مع مشروبك المفضل.</span></p></div>
+  <div class="amp en">&amp;</div>
+  <div class="wd"><span class="en">Style</span><small><span data-k="k17">يعني ستايلك</span></small><p><span data-k="k6">لأن كوبك جزء من ذوقك، ويعكس شخصيتك.</span></p></div>
+ </div>
+ <p class="sum"><span data-k="k4">وجمعناهم مع بعض… عشان كل رشفة تكون بستايل ♡</span></p>
+ <div class="vals">
+  <div class="card"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="#7A6253" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div><h3><span data-k="k16">تصاميم حصرية</span></h3><p><span data-k="k10">كل تصميم مختار بعناية.</span></p></div>
+  <div class="card"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="#7A6253" stroke-width="2" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M12 9v12M3 13h18M12 9C9 9 7 4 9.5 4S12 9 12 9s.5-5 2.5-5S15 9 12 9z"/></svg></div><h3><span data-k="k18">تغليف يفرّح</span></h3><p><span data-k="k8">يوصلكم مرتب وناعم، يصلح هدية.</span></p></div>
+  <div class="card"><div class="n"><svg viewBox="0 0 24 24" fill="#7A6253"><path d="M12 20s-7-4.4-9-8.6C1.6 8.2 3.6 5 6.8 5c2 0 3.4 1.1 5.2 3 1.8-1.9 3.2-3 5.2-3 3.2 0 5.2 3.2 3.8 6.4C19 15.6 12 20 12 20z"/></svg></div><h3><span data-k="k13">من البحرين ولكم</span></h3><p><span data-k="k9">مشروع بحريني، مسوي بكل حب.</span></p></div>
+ </div>
+</section>
+
+<style>
+.ct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:820px;margin:0 auto}
+.ci{text-align:center;padding:30px 22px;text-decoration:none;display:block;transition:transform .2s}
+.ci:hover,.ci:focus-visible{transform:translateY(-4px);outline:none}
+.ci .ic{width:86px;height:86px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;border:3px solid var(--br)}
+.ci .ic svg{width:44px;height:44px}
+.ci h3{margin:0;font-size:24px}
+.ci .v{display:block;direction:ltr;font:700 18px system-ui,sans-serif;margin:4px 0 14px}
+.ci .btn{min-height:46px;padding:6px 24px;font-size:16px}
+.note{max-width:820px;margin:24px auto 0;text-align:center}
+@media(max-width:600px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page" id="p-contact" aria-label="تواصل">
+ <div class="plq"><strong><span data-k="k14">تواصلوا ويانا</span></strong><span class="en" data-k="s3">say hi ♡</span></div>
+ <div class="ct">
+  <a class="card ci" href="https://instagram.com/sipstyle.bh"><div class="ic" style="background:var(--pk)"><svg viewBox="0 0 24 24" fill="none" stroke="#7A6253" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="#7A6253"/></svg></div><h3><span data-k="k21">انستقرام</span></h3><span class="v">@sipstyle.bh</span><span class="btn p"><span data-k="k23">تابعونا</span></span></a>
+  <a class="card ci" href="https://wa.me/97339690552"><div class="ic" style="background:var(--y)"><svg viewBox="0 0 24 24" fill="none" stroke="#7A6253" stroke-width="2" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2z" fill="#7A6253" stroke="none"/></svg></div><h3><span data-k="k28">واتساب</span></h3><span class="v">+973 3969 0552</span><span class="btn y"><span data-k="k24">راسلونا</span></span></a>
+ </div>
+ <p class="note card"><span data-k="k3">عندكم سؤال أو فكرة؟ راسلونا على الواتساب أو بالخاص في الانستقرام، ونرد عليكم بأسرع وقت 🤍</span></p>
+</section>
+</main>
+
+<style>
+footer{background:var(--pk);position:relative;padding:40px 20px 30px;margin-top:40px;flex:none}
+footer::before{content:"";position:absolute;inset:-28px 0 auto 0;height:30px;background:radial-gradient(circle at 30px 30px,var(--pk) 26px,var(--br) 27px 29px,transparent 30px) 0 0/60px 30px repeat-x}
 .fi{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
 .fi .en{font-size:30px}.fi small{display:block;font-size:20px}
 .fl{display:flex;flex-wrap:wrap;gap:10px 22px;font:600 15px system-ui,sans-serif;direction:ltr}
 </style>
 <footer><div class="fi">
- <div><span class="en">Sip <b>&amp;</b> Style</span><small class="en" style="color:var(--br)">sip, smile, style ♡</small></div>
+ <div><span class="en">Sip <b>&amp;</b> Style</span><small class="en">sip, smile, style ♡</small></div>
  <div class="fl"><a href="https://instagram.com/sipstyle.bh">@sipstyle.bh</a><a href="https://wa.me/97339690552">+973 3969 0552</a></div>
 </div></footer>
+
+<style>
+/* calm theme */
+body{background-image:none;background:#FFFCF6}
+.aw{height:70px;border-top-width:6px;background:repeating-linear-gradient(90deg,var(--pk) 0 50px,#fff 50px 100px)}
+.aw::after{height:24px;inset:auto 0 -22px 0;background:radial-gradient(circle at 25px 0,var(--pk) 22px,var(--br) 23px 25px,transparent 26px) 0 0/50px 24px repeat-x}
+header{margin-top:-62px}
+.logo{font-size:26px;border-width:2px;padding:0 18px;box-shadow:none}
+.tabs a{border-width:2px;min-height:42px;font-size:15px;box-shadow:none!important}
+.tabs a[aria-current=page]{background:var(--pk)}
+.lang{border-width:2px;min-height:42px;background:#fff}
+.page{padding-top:72px;padding-bottom:72px}
+.plq,.ticket{outline:0;border-width:2px;box-shadow:none;border-radius:999px;padding:6px 34px}
+.plq strong{font-size:clamp(24px,3.4vw,32px)}
+.ticket{padding:10px 44px;background:var(--y)}
+.ticket strong{font-size:clamp(40px,7vw,60px)}
+.card,.wd{outline:0;border:1.5px solid rgba(122,98,83,.25);box-shadow:0 10px 30px rgba(122,98,83,.07);border-radius:24px}
+.wd:first-child{background:#FDF0F3}.wd:last-child{background:#FDF5DC}
+.btn{border-width:2px;box-shadow:none;min-height:48px}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 6px 16px rgba(122,98,83,.15)}
+.btn.w{background:#fff}
+.n,.ci .ic{border-width:0}
+.ci .ic{width:76px;height:76px}
+.art .sh{opacity:.6}
+.h{opacity:.7}
+.h:nth-of-type(3){display:none}
+.amp{font-size:52px}
+#p-home h1{margin-top:24px}
+footer{padding-top:32px}
+footer::before{height:24px;inset:-22px 0 auto 0;background:radial-gradient(circle at 25px 24px,var(--pk) 22px,var(--br) 23px 25px,transparent 26px) 0 0/50px 24px repeat-x}
+@media(max-width:700px){.tabs{background:#fff;border:1.5px solid rgba(122,98,83,.2);box-shadow:0 10px 30px rgba(122,98,83,.15)}.tabs a{color:var(--br)}header{margin-top:-58px}.page{padding-top:56px}}
+</style>
+<script>
+{
+const D={"k0": ["نآمن إن التفاصيل الصغيرة هي اللي تفرق. كوب حلو مع قهوة الصبح يقدر يغير مزاجك، وعشان جذي نبي كوبك يكون جزء من تفاصيلك الحلوة كل يوم.", "We believe the little details make the difference. A pretty cup with your morning coffee can change your whole mood — so we want your cup to be part of your sweet everyday details."], "k1": ["Sip &amp; Style مشروع بحريني صغير للقلاصات والمقات والأكواب والكوسترات. نختار لكم تصاميم خاصة وحصرية تناسب ذوقكم ومزاجكم.", "Sip &amp; Style is a small Bahraini project for cups, tumblers, mugs and coasters. We pick special, exclusive designs that match your taste and your mood."], "k2": ["مشروع بحريني صغير قاعد يتجهز لكم بكل حب. تصاميم خاصة وحصرية بتوصلكم قريب إن شاء الله، تابعونا عشان تكونون أول من يشوف ♡", "A small Bahraini project, getting ready for you with lots of love. Special, exclusive designs are on their way soon — follow us to be the first to see them ♡"], "k3": ["عندكم سؤال أو فكرة؟ راسلونا على الواتساب أو بالخاص في الانستقرام، ونرد عليكم بأسرع وقت 🤍", "Have a question or an idea? Message us on WhatsApp or in our Instagram DMs, and we'll get back to you as soon as we can 🤍"], "k4": ["وجمعناهم مع بعض… عشان كل رشفة تكون بستايل ♡", "Put them together… so every sip comes with style ♡"], "k5": ["لحظة صغيرة حلوة في يومك، مع مشروبك المفضل.", "A small sweet moment in your day, with your favourite drink."], "k6": ["لأن كوبك جزء من ذوقك، ويعكس شخصيتك.", "Because your cup is part of your taste, and shows who you are."], "k7": ["ليش سمّينا نفسنا Sip &amp; Style؟", "Why Sip &amp; Style?"], "k8": ["يوصلكم مرتب وناعم، يصلح هدية.", "Arrives neat and soft — perfect as a gift."], "k9": ["مشروع بحريني، مسوي بكل حب.", "A Bahraini project, made with love."], "k10": ["كل تصميم مختار بعناية.", "Every design is carefully chosen."], "k11": ["تابعونا في الانستقرام", "Follow us on Instagram"], "k12": ["تفاصيل حلوة لكل يوم", "Little sweet details, every day"], "k13": ["من البحرين ولكم", "From Bahrain, for you"], "k14": ["تواصلوا ويانا", "Get in touch"], "k15": ["تعرفوا علينا", "Get to know us"], "k16": ["تصاميم حصرية", "Exclusive designs"], "k17": ["يعني ستايلك", "means your style"], "k18": ["تغليف يفرّح", "Happy packaging"], "k19": ["يعني رشفة", "means a sip"], "k20": ["الرئيسية", "Home"], "k21": ["انستقرام", "Instagram"], "k22": ["مشروعنا", "Our project"], "k23": ["تابعونا", "Follow us"], "k24": ["راسلونا", "Message us"], "k25": ["من نحن", "About"], "k26": ["قريباً", "Coming Soon"], "k27": ["فكرتنا", "Our idea"], "k28": ["واتساب", "WhatsApp"], "k29": ["تواصل", "Contact"], "s1": ["coming soon", "قريباً"], "s2": ["about us", "من نحن"], "s3": ["say hi ♡", "تواصلوا ويانا ♡"]},lb=document.getElementById('lang');
+function setL(l){document.documentElement.lang=l;document.documentElement.dir=l==='en'?'ltr':'rtl';
+ for(const e of document.querySelectorAll('[data-k]')){e.innerHTML=D[e.dataset.k][l==='en'?1:0]}
+ lb.textContent=l==='en'?'ع':'EN';try{localStorage.setItem('ss-lang',l)}catch(e){}}
+lb.addEventListener('click',()=>setL(document.documentElement.lang==='en'?'ar':'en'));
+let L='ar';try{L=localStorage.getItem('ss-lang')||'ar'}catch(e){}
+setL(L);
+const pages=['home','about','contact'];
+function show(){
+ const h=location.hash.slice(1),id=pages.includes(h)?h:'home';
+ for(const p of pages){document.getElementById("p-"+p).classList.toggle('on',p===id)}
+ for(const a of document.querySelectorAll('.tabs a')){a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+id);if(a.hasAttribute('aria-current'))a.setAttribute('aria-current','page')}
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+}
+</script>
 </body></html>
