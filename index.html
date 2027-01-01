@@ -683,7 +683,7 @@ const open=()=>{render();M.classList.add('on');M.setAttribute('aria-hidden','fal
 fab.addEventListener('click',open);document.getElementById('bagx').addEventListener('click',close);
 M.addEventListener('click',e=>{if(e.target===M)close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 G.addEventListener('change',()=>{GW.hidden=!G.checked;if(G.checked)GM.focus()});
-const API='',bs=document.getElementById('bsend');
+const API='https://script.google.com/macros/s/AKfycbxBhiwcOZum9_479XvPzc_KrBScudND6qzY1cCnsbsh48dUjBc7DwXRMcWl9H-e-dxN/exec',bs=document.getElementById('bsend');
 function applyStock(o){if(!o)return;for(const k in o)STOCK[k]=+o[k]||0;window.SS_stock&&SS_stock();render()}
 if(API){fetch(API).then(r=>r.json()).then(d=>applyStock(d.stock)).catch(()=>{});setInterval(()=>{if(!document.hidden)fetch(API).then(r=>r.json()).then(d=>applyStock(d.stock)).catch(()=>{})},60000)}
 function waMsg(){const E=en();
